@@ -30,7 +30,7 @@ This repository contains my Python practice programs while learning Python step-
 - max() Function
 - min() Function
 - remove() Method
-
+ 
 ## 🌱 About Me
 
 I am currently learning Python and improving my problem-solving skills by practicing daily and uploading my progress to GitHub.
